@@ -46,7 +46,7 @@ public class Problem1 {
 
             // Read the title.
             System.out.print("Enter a project title: ");
-            readme.setTitle(scanner.nextLine());
+            readme.setTitle(scanner.    nextLine());
 
             // Read the description.
             System.out.println("Enter a project description, with two blank" +
