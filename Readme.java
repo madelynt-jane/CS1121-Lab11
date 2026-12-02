@@ -11,8 +11,9 @@ public class Readme {
     private String description;
     private List<String> requirements;
     private String command;
-private String filename;
-    /**java 
+    private String fileName;
+
+    /**
      * Get the title of the readme.
      *
      * @return the title
@@ -118,6 +119,26 @@ private String filename;
      */
     public String getCommand() {
         return command;
+    }
+
+    /**
+     * Set the file name to run the project of the readme.
+     *
+     * @param fileName the new file name
+     */
+    public void setFileName(String fileName)
+    {
+        this.fileName = fileName;
+    }
+
+    /**
+     * Get the run file name of the readme
+     *
+     * @return the file name
+     */
+    public String getFileName()
+    {
+        return fileName;
     }
 
     @Override
