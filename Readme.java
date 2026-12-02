@@ -11,8 +11,8 @@ public class Readme {
     private String description;
     private List<String> requirements;
     private String command;
-
-    /**
+private String filename;
+    /**java 
      * Get the title of the readme.
      *
      * @return the title
@@ -47,7 +47,23 @@ public class Readme {
     public void setDescription(String description) {
         this.description = description;
     }
+/**java 
+     * Get the title of the readme.
+     *
+     * @return the title
+     */
+    public String getfilename() {
+        return filename;
+    }
 
+    /**
+     * Set the title of the readme.
+     *
+     * @param filename the new title
+     */
+    public void setfilename(String filename) {
+        this.filename = filename;
+    }
     /**
      * Set the description of the readme using a list of lines
      *

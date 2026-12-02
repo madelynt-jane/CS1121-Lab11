@@ -40,6 +40,9 @@ public class Problem1 {
         try (Scanner scanner = new Scanner(System.in)) {
 
             // Read the title.
+            System.out.print("Enter Filename");
+            readme.setfilename(scanner.nextLine());
+            // Read the title.
             System.out.print("Enter a project title: ");
             readme.setTitle(scanner.nextLine());
 
@@ -62,7 +65,7 @@ public class Problem1 {
             readme.setCommand(command);
         }
 
-        File readmeFile = new File("README.md");
+        File readmeFile = new File(readme.getfilename());
         try (PrintWriter printWriter = new PrintWriter(readmeFile)) {
             printWriter.print(readme);
         }
