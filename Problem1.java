@@ -35,9 +35,14 @@ public class Problem1 {
         return lines;
     }
 
-    public static void main(String[] args) throws FileNotFoundException {
+    public static void main(String[] args) throws FileNotFoundException 
+    {
         Readme readme = new Readme();
-        try (Scanner scanner = new Scanner(System.in)) {
+        try (Scanner scanner = new Scanner(System.in)) 
+        {
+            // Read the file name.
+            System.out.print("Enter a file name: ");
+            readme.setFileName(scanner.nextLine());
 
             // Read the title.
             System.out.print("Enter a project title: ");
@@ -62,7 +67,7 @@ public class Problem1 {
             readme.setCommand(command);
         }
 
-        File readmeFile = new File("README.md");
+        File readmeFile = new File(readme.getFileName());
         try (PrintWriter printWriter = new PrintWriter(readmeFile)) {
             printWriter.print(readme);
         }
