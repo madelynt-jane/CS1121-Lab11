@@ -1,0 +1,58 @@
+
+Lab Partner Info
+Record the following information about everyone in your lab group: 
+Name: Arjun Chandra
+MTU email: 
+Name: Maddie Thompson
+MTU email: madelynt@mtu.edu
+
+
+Name: Jackson Diekema
+MTU Email: jdiekema@mtu.edu
+
+Questions
+
+What were your predictions for how the program would run?
+
+Arjun: Basically it would run similarly to the last time that we were in lab as we are essentially collaborating on the same code. 
+
+Maddie: The program will go through with creating a README file where it asks you to put in a project title, a description and adding two blanks will move onto the requirements and two blanks will move it onto the command line to run the program. It also creates the README.md file.
+
+Jackson: It should create a new README file though prompts with a title, description, and two blank lines to finish that it will delete when it makes the file.
+
+
+Did the program run differently than expected? What did it do?
+
+Arjun: Not really, it was just as confusing as last time. The only difference is that it asked for more user input. 
+
+Maddie: It created a README.md file by prompting the user for input so it ran as expected when initially compiled.
+
+It threw two errors for me, but they could be VScode errors and not program errors. (amendment, it was a VScode problem and not a program problem) It asked for the prompts as expected after I closed and opened VScode again.
+What is something you need to be careful of when using source control with git? How can you resolve or avoid this problem?
+
+Arjun: Being careful with -m, and git pull. It is more complicated having multiple people trying to do that.
+
+Maddie: Merge conflicts when collaborating in a group. Have different people work on certain parts of the code to avoid merge conflicts.
+
+Jackson: Be careful when working on the same files. Pull frequently to make sure you are up to date.
+
+
+How would you design a program that uses savable user preferences?
+
+Arjun: I would try using multiple different classes, because then you would be able to change your variables a bit easier. 
+Maddie: Using different classes with variables that are static can save certain user preferences because static keeps things the same each time.
+
+Jackson: I would try to make sure that important things stay static while other classes get pulled often to stay up to date. 
+
+
+
+A .gitignore is a special file that list things that shouldn't be uploaded to version control. What files might you create while programming that shouldn't be added to version control?
+
+Maddie: Extensions used inside of the IDE/settings used in the IDE or terminal when editing files.
+
+
+
+
+Arjun: Possibly excess files that were saved in your folder, like the md file, or also extensions may be something that you can .gitignore. 
+
+Jackson: Extra files that are unnecessary such as reverted versions that don’t work, test files, and md files that aren’t function necessary.
